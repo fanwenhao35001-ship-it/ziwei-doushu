@@ -1,0 +1,18 @@
+{
+  "name": "ziwei-doushu",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite --host 127.0.0.1",
+    "test": "tsx test.ts"
+  },
+  "dependencies": {
+    "iztro": "^2.5.8",
+    "lunar-javascript": "^1.7.3"
+  },
+  "devDependencies": {
+    "vite": "^7.3.6",
+    "tsx": "^4.19.0"
+  }
+}
